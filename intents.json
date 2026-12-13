@@ -1,0 +1,49 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["\\bhi\\b", "\\bhello\\b", "\\bhey\\b", "good morning", "good evening"],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hey there! What can I assist you with?"
+      ]
+    },
+    {
+      "tag": "hours",
+      "patterns": ["\\bhours\\b", "\\bopen\\b", "\\bclose\\b", "working time", "when are you"],
+      "responses": [
+        "We are open Monday through Friday, from 9:00 AM to 6:00 PM.",
+        "Our support hours are 9 AM – 6 PM on weekdays."
+      ]
+    },
+    {
+      "tag": "pricing",
+      "patterns": ["\\bprice\\b", "\\bcost\\b", "\\bpricing\\b", "how much", "\\bplans\\b", "\\bfee\\b"],
+      "responses": [
+        "Our Basic plan is free, and the Pro plan starts at $15/month.",
+        "You can get started for free, or upgrade to Pro for $15/month."
+      ]
+    },
+    {
+      "tag": "support",
+      "patterns": ["\\bhelp\\b", "\\bsupport\\b", "\\bissue\\b", "\\berror\\b", "broken", "not working"],
+      "responses": [
+        "I can help with that! Could you describe the issue in a bit more detail?",
+        "For technical issues, you can also reach our team at support@example.com."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["\\bbye\\b", "goodbye", "see you", "\\bexit\\b", "\\bquit\\b"],
+      "responses": [
+        "Goodbye! Have a great day.",
+        "See you later! Feel free to reach out anytime."
+      ]
+    }
+  ],
+  "fallbacks": [
+    "I'm not sure I understand. Could you rephrase that?",
+    "Sorry, I didn't catch that. You can ask me about our hours, pricing, or support!",
+    "Hmm, I don't have an answer for that yet. Try asking something else."
+  ]
+}
