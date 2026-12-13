@@ -16,13 +16,11 @@ def preprocess_text(text):
 def get_response(user_input, data):
     cleaned_input = preprocess_text(user_input)
 
-    # Check each intent's regex patterns
     for intent in data["intents"]:
         for pattern in intent["patterns"]:
             if re.search(pattern, cleaned_input):
                 return random.choice(intent["responses"]), intent["tag"]
 
-    # Return a fallback response if no pattern matches
     return random.choice(data["fallbacks"]), "fallback"
 
 def run_chatbot():
